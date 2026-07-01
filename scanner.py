@@ -4,7 +4,7 @@ import os
 import sys
 import yara
 import json
-from datetime import datetime
+from datetime import datetime 
 
 def compile_rules(rules_dir):
     sources = {}
